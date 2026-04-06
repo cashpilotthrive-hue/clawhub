@@ -1,5 +1,6 @@
 import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { AppProviders } from "../components/AppProviders";
 import { ClientOnly } from "../components/ClientOnly";
 import { DeploymentDriftBanner } from "../components/DeploymentDriftBanner";
@@ -115,6 +116,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           </div>
           <ClientOnly>
             <Analytics />
+            <SpeedInsights />
           </ClientOnly>
         </AppProviders>
         <Scripts />
